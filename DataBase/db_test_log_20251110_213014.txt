@@ -1,0 +1,5 @@
+
+--- Total Users ---
+(1, 'Alice', 'alice@mail.com', 'Bangalore')
+(2, 'Bob', 'bob@mail.com', 'Chennai')
+(3, 'Charlie', 'charlie@mail.com', 'Hyderabad')

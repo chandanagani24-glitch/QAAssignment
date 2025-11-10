@@ -5,10 +5,33 @@ This project demonstrates database testing using MySQL. It includes:
 - 10 complex SQL queries (joins, subqueries, window functions, aggregations, CASE WHEN, date functions)
 - Python script to connect to MySQL and validate query results
 
-Prerequisites
-- MySQL Server installed
-- Python 3.x installed
-- VS Code installed (or any IDE)
-- Python package: `mysql-connector-python`
-```bash
+
+/Database
+
+- db_test_sqlite.py      # Python script for executing & validating queries
+- shopdb.sql            # Database schema (tables creation) & 10 complex SQL queries
+-  README.md             # Documentation file (this one)
+- /screenshots/          # Folder for execution proof
+
+Setup Instructions:
+1. Prerequisites
+Python 3.13.0 installed
+MySQL installed locally
+Git installed
+VS Code
+
+
+Clone Repository:
+git clone https://github.com/chandanagani24-glitch/QAAssignment.git
+cd QAAssignment/Database
+
+Create Virtual Environment:
+python3 -m venv venv
+source venv/bin/activate   # macOS/Linux
+
+Install Dependencies:
 pip install mysql-connector-python
+
+Execution Steps
+To Run Database Test (SQLite version):
+python3 db_test_sqlite.py
